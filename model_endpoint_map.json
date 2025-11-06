@@ -1,0 +1,27 @@
+{
+  "o3-xxx": [
+    {
+      "session_id": "b2096d33-2651-4802-97c1-c9b788c01c7a",
+      "mode": "direct_chat"
+    },
+    {
+      "session_id": "session_for_battle_A",
+      "mode": "battle",
+      "battle_target": "A"
+    },
+    {
+      "session_id": "session_for_battle_B",
+      "mode": "battle",
+      "battle_target": "B"
+    }
+  ],
+  "claude-sonnet-4-5-20250929": {
+      "session_id": "019a53fc-c55c-7a1e-bbd5-1e99966ab8d5",
+      "mode": "direct_chat"
+    },
+  "gemini-2.5-flash-image-preview (nano-banana)": {
+      "session_id": "019a551e-e0f0-7c12-a2bd-75f492d80eab",
+      "mode": "battle",
+      "battle_target": "A"
+    }
+}
