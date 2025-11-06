@@ -43,7 +43,7 @@
 
   // 文件床上传API的URL
   // 这是您 file_bed_server/main.py 服务的 /upload 端点地址。
-  // 注意: 为了兼容可能存在的旧版解析器，建议将 // 转义为 \/\/ http:\/\/149.88.74.40:5180/upload
+  // 注意: 为了兼容可能存在的旧版解析器，建议将 // 转义为 \/\/ 
   "file_bed_upload_url": "https:\/\/api.spinsnow.fun/file-bed-server/upload",
 
   // 文件床 API Key
